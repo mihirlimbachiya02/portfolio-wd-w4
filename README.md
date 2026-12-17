@@ -3,7 +3,7 @@
 A responsive personal portfolio page built with plain HTML, CSS and JavaScript, made for the internship tasks
 **Week 1: Build the Page Structure**, **Week 2: Style It with CSS** and **Week 3: Add JavaScript** and **Week 4: Publish Your Website**.
 
-**Live site:** https://portfolio-wd-w4.github.io/
+**Live site:** https://mihirlimbachiya02.github.io/portfolio-wd-w4.github.io/
 
 ## Preview
 
