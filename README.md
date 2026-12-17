@@ -3,7 +3,7 @@
 A responsive personal portfolio page built with plain HTML, CSS and JavaScript, made for the internship tasks
 **Week 1: Build the Page Structure**, **Week 2: Style It with CSS** and **Week 3: Add JavaScript** and **Week 4: Publish Your Website**.
 
-**Live site:** https://mihirlimbachiya02.github.io/
+**Live site:** https://portfolio-wd-w4.github.io/
 
 ## Preview
 
@@ -75,7 +75,3 @@ Optional: use the **Live Server** extension in VS Code to reload the page automa
 
 - The contact form has no back end. It checks the email but does not send anything.
 - Project banners are simple placeholder graphics, not real screenshots.
-
-## Author
-
-Mihirr, [github.com/mihirlimbachiya02](https://github.com/mihirlimbachiya02)
